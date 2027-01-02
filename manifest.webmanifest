@@ -1,0 +1,61 @@
+{
+  "id": "/?utm_source=pwa",
+  "name": "Plantão Reality · Enquetes & Parciais Ao Vivo",
+  "short_name": "Plantão Reality",
+  "description": "Vote em 1 toque, acompanhe parciais em tempo real, notícias das 5 Casas de Vidro, Rancho, A Fazenda e achadinhos virais.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "/?utm_source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "categories": ["entertainment", "news", "shopping"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Votar na Enquete Ao Vivo",
+      "short_name": "Enquete",
+      "url": "/?utm_source=pwa_enquete",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Notícias & Blog",
+      "short_name": "Blog",
+      "url": "/blog/?utm_source=pwa_blog",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Achadinhos & Ofertas",
+      "short_name": "Vitrine",
+      "url": "/achadinhos/?utm_source=pwa_vitrine",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

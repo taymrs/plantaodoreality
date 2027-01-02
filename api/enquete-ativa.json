@@ -1,0 +1,58 @@
+{
+  "active": false,
+  "type": "casa_de_vidro",
+  "title": "Casa de Vidro 27 · Quem merece entrar na casa?",
+  "poll_url": "https://plantaobbb27.netlify.app/paredao?utm_source=resultadosjbcerto&utm_medium=card_votacao&utm_campaign=bbb27",
+  "updated_at": "2027-01-02T10:30:15-03:00",
+  "total_votes": 32832,
+  "participants": [
+    {
+      "id": "fernanda-bande",
+      "name": "Fernanda Bande",
+      "photo": "https://plantaobbb27.netlify.app/fotos/fernanda-bande.jpg",
+      "signo": "Câncer",
+      "percent": 25.2,
+      "vote_url": "https://plantaobbb27.netlify.app/paredao?votar=fernanda-bande&utm_source=resultadosjbcerto&utm_medium=card_votacao&utm_campaign=bbb27"
+    },
+    {
+      "id": "gkay",
+      "name": "Gkay",
+      "photo": "https://plantaobbb27.netlify.app/fotos/gkay.jpg",
+      "signo": "Sagitário",
+      "percent": 23.4,
+      "vote_url": "https://plantaobbb27.netlify.app/paredao?votar=gkay&utm_source=resultadosjbcerto&utm_medium=card_votacao&utm_campaign=bbb27"
+    },
+    {
+      "id": "eduardo-sterblitch",
+      "name": "Eduardo Sterblitch",
+      "photo": "https://plantaobbb27.netlify.app/fotos/eduardo-sterblitch.jpg",
+      "signo": "Capricórnio",
+      "percent": 16.9,
+      "vote_url": "https://plantaobbb27.netlify.app/paredao?votar=eduardo-sterblitch&utm_source=resultadosjbcerto&utm_medium=card_votacao&utm_campaign=bbb27"
+    },
+    {
+      "id": "nicole-bahls",
+      "name": "Nicole Bahls",
+      "photo": "https://plantaobbb27.netlify.app/fotos/nicole-bahls.jpg",
+      "signo": "Escorpião",
+      "percent": 15.2,
+      "vote_url": "https://plantaobbb27.netlify.app/paredao?votar=nicole-bahls&utm_source=resultadosjbcerto&utm_medium=card_votacao&utm_campaign=bbb27"
+    },
+    {
+      "id": "supla",
+      "name": "Supla",
+      "photo": "https://plantaobbb27.netlify.app/fotos/supla.jpg",
+      "signo": "Áries",
+      "percent": 10.6,
+      "vote_url": "https://plantaobbb27.netlify.app/paredao?votar=supla&utm_source=resultadosjbcerto&utm_medium=card_votacao&utm_campaign=bbb27"
+    },
+    {
+      "id": "diego-alemao",
+      "name": "Diego Alemão",
+      "photo": "https://plantaobbb27.netlify.app/fotos/diego-alemao.jpg",
+      "signo": "Aquário",
+      "percent": 8.7,
+      "vote_url": "https://plantaobbb27.netlify.app/paredao?votar=diego-alemao&utm_source=resultadosjbcerto&utm_medium=card_votacao&utm_campaign=bbb27"
+    }
+  ]
+}

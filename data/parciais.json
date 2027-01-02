@@ -1,0 +1,88 @@
+{
+  "paredaoNumero": 0,
+  "modo": "pre_temporada_cotados",
+  "enqueteExternaAtiva": false,
+  "tipoEnqueteExterna": "casa_de_vidro",
+  "tituloEnqueteExterna": "Casa de Vidro 27 · Quem merece entrar na casa?",
+  "tituloEnquete": "Termômetro Pré-Estreia · Quem você MAIS quer ver confirmado em 11 de Janeiro?",
+  "subtituloEnquete": "Nomes mais cotados nas listas de bastidores da imprensa · Toque na foto para votar em 1 clique",
+  "atualizadoEm": "2027-01-02T10:30:15-03:00",
+  "tipoVoto": "ficar",
+  "totalVotosAgregados": 32832,
+  "viradaDetectada": true,
+  "alertaDestaque": "SÁBADO QUENTE · FALTAM 6 DIAS PRO BIG DAY: Fernanda Bande (25,2%) e Gkay (23,4%) lideram a disputa dos mais pedidos pro BBB 27!",
+  "participantes": [
+    {
+      "id": "fernanda-bande",
+      "nome": "Fernanda Bande (Veterana)",
+      "signo": "Câncer",
+      "grupo": "Cotada Veteranos · Ex-BBB 24 (Loba)",
+      "fotoUrl": "/fotos/fernanda-bande.jpg",
+      "iniciais": "FB",
+      "percentual": 25.2,
+      "votos": 8263,
+      "variacao1h": 0.3,
+      "cor": "#f97316"
+    },
+    {
+      "id": "gkay",
+      "nome": "Gkay (Camarote)",
+      "signo": "Sagitário",
+      "grupo": "Cotada Camarote · Influenciadora & Humorista",
+      "fotoUrl": "/fotos/gkay.jpg",
+      "iniciais": "GK",
+      "percentual": 23.4,
+      "votos": 7674,
+      "variacao1h": -0.2,
+      "cor": "#ec4899"
+    },
+    {
+      "id": "eduardo-sterblitch",
+      "nome": "Eduardo Sterblitch (Camarote)",
+      "signo": "Capricórnio",
+      "grupo": "Cotado Camarote · Ator & Humorista",
+      "fotoUrl": "/fotos/eduardo-sterblitch.jpg",
+      "iniciais": "ES",
+      "percentual": 16.9,
+      "votos": 5540,
+      "variacao1h": 0.3,
+      "cor": "#8b5cf6"
+    },
+    {
+      "id": "nicole-bahls",
+      "nome": "Nicole Bahls (Camarote)",
+      "signo": "Escorpião",
+      "grupo": "Cotada Camarote · Apresentadora",
+      "fotoUrl": "/fotos/nicole-bahls.jpg",
+      "iniciais": "NB",
+      "percentual": 15.2,
+      "votos": 4982,
+      "variacao1h": -0.2,
+      "cor": "#06b6d4"
+    },
+    {
+      "id": "supla",
+      "nome": "Supla (Camarote)",
+      "signo": "Áries",
+      "grupo": "Cotado Camarote · Cantor",
+      "fotoUrl": "/fotos/supla.jpg",
+      "iniciais": "SP",
+      "percentual": 10.6,
+      "votos": 3479,
+      "variacao1h": 0.3,
+      "cor": "#eab308"
+    },
+    {
+      "id": "diego-alemao",
+      "nome": "Diego Alemão (Ex-Campeão)",
+      "signo": "Aquário",
+      "grupo": "Cotado Dinâmica Campeões · Campeão BBB 7",
+      "fotoUrl": "/fotos/diego-alemao.jpg",
+      "iniciais": "DA",
+      "percentual": 8.7,
+      "votos": 2894,
+      "variacao1h": -0.2,
+      "cor": "#10b981"
+    }
+  ]
+}

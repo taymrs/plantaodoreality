@@ -1,0 +1,1444 @@
+{
+  "atualizadoEm": "2026-12-29T09:25:00-03:00",
+  "fonte": "tiktok_rotacao.xlsx (Lista Oficial de Afiliados TikTok Shop da Taynara)",
+  "totalProdutos": 119,
+  "totalLinksVerificados": 122,
+  "linksPermitidos": [
+    "https://vt.tiktok.com/ZS9fcqeFdn4fB-Gyl1z/",
+    "https://vt.tiktok.com/ZS9fcq8kuMwTU-zCuOY/",
+    "https://vt.tiktok.com/ZS9fcqFekGL1Q-seI4f/",
+    "https://vt.tiktok.com/ZS9fcq69xJxrY-0ohkL/",
+    "https://vt.tiktok.com/ZS9fcqPm9vdFm-bVNPD/",
+    "https://vt.tiktok.com/ZS9fcqfgpdj1y-Y9Hup/",
+    "https://vt.tiktok.com/ZS9fcqX4hHM2X-s6tF2/",
+    "https://vt.tiktok.com/ZS9fcbYNNtVBS-3vJAB/",
+    "https://vt.tiktok.com/ZS9fcgdhRoBdV-CTCAC/",
+    "https://vt.tiktok.com/ZS9fcgNYa5xMv-4yEl3/",
+    "https://vt.tiktok.com/ZS9fcg5NjQWr1-4oxIs/",
+    "https://vt.tiktok.com/ZS9fcguktpDSd-rpCVb/",
+    "https://vt.tiktok.com/ZS9fcgmHSfaNR-f4cZ8/",
+    "https://vt.tiktok.com/ZS9fcggoa2bL4-Ag8gp/",
+    "https://vt.tiktok.com/ZS9fcgWgmJu8U-WvzMC/",
+    "https://vt.tiktok.com/ZS9fcgTnVX1ck-yzxZo/",
+    "https://vt.tiktok.com/ZS9fcpej3GUvE-3PLY4/",
+    "https://vt.tiktok.com/ZS9fcpdy7fEAf-fWgeC/",
+    "https://vt.tiktok.com/ZS9fcpjrc6kmt-xo7eK/",
+    "https://vt.tiktok.com/ZS9fcgkdhXJ1H-IdFfW/",
+    "https://vt.tiktok.com/ZS9fcpYKTnUQM-YfdNn/",
+    "https://vt.tiktok.com/ZS9fcqhGMjn4e-h0UYr/",
+    "https://vt.tiktok.com/ZS9fcpY8DJG5M-KNZGK/",
+    "https://vt.tiktok.com/ZS9fcqDH4NkPt-b3tKI/",
+    "https://vt.tiktok.com/ZS9fcphDL1342-QGVro/",
+    "https://vt.tiktok.com/ZS9fcpS3poAXC-uhkcU/",
+    "https://vt.tiktok.com/ZS9fcpV7gQsYF-beiCc/",
+    "https://vt.tiktok.com/ZS9fcpv8S2cYQ-pjicM/",
+    "https://vt.tiktok.com/ZS9fcpqmPeeA7-ZlKdp/",
+    "https://vt.tiktok.com/ZS9fcs62qwj4G-xBiOQ/",
+    "https://vt.tiktok.com/ZS9fcskc2F1qE-MVfSL/",
+    "https://vt.tiktok.com/ZS9fcqbMGjw8k-5pEXk/",
+    "https://vt.tiktok.com/ZS9fcg4xvfCAS-XaEfN/",
+    "https://vt.tiktok.com/ZS9fcsNSQNX26-yxkWZ/",
+    "https://vt.tiktok.com/ZS9fcpKQX7hwB-a3o6U/",
+    "https://vt.tiktok.com/ZS9fcs2JhQ3DH-wwkI4/",
+    "https://vt.tiktok.com/ZS9fcs6HELnBC-IfG5N/",
+    "https://vt.tiktok.com/ZS9fcsfxEf8Dx-O1c7P/",
+    "https://vt.tiktok.com/ZS9fcswqh7ywu-mdBNZ/",
+    "https://vt.tiktok.com/ZS9fcGL3RdxYh-SIgvP/",
+    "https://vt.tiktok.com/ZS9fcG5de3uU5-2SIu9/",
+    "https://vt.tiktok.com/ZS9fcGHQMaba4-Ipr2w/",
+    "https://vt.tiktok.com/ZS9fcsRVwShu7-FNBxB/",
+    "https://vt.tiktok.com/ZS9fcGpKJxBNt-WB0xz/",
+    "https://vt.tiktok.com/ZS9fcGs49UXQT-gHbZL/",
+    "https://vt.tiktok.com/ZS9fcGtF7goXE-SxPJc/",
+    "https://vt.tiktok.com/ZS9fcq7xPj1ak-xeVpL/",
+    "https://vt.tiktok.com/ZS9fcpw64eJPn-nmnHY/",
+    "https://vt.tiktok.com/ZS9fcG3fc7oB7-176y3/",
+    "https://vt.tiktok.com/ZS9fcGKoPt5oU-w4slt/",
+    "https://vt.tiktok.com/ZS9fcpCdLQq8U-Gslns/",
+    "https://vt.tiktok.com/ZS9fcpuH4bu6U-GJ0mX/",
+    "https://vt.tiktok.com/ZS9fcGECxd1YQ-Uqxzp/",
+    "https://vt.tiktok.com/ZS9fcqGACUN27-CDXKA/",
+    "https://vt.tiktok.com/ZS9fcG2sv3jCX-2OC5z/",
+    "https://vt.tiktok.com/ZS9fct1xW4AUg-IDnFy/",
+    "https://vt.tiktok.com/ZS9fcquD9D1gd-dT6p4/",
+    "https://vt.tiktok.com/ZS95rpEXTWeYV-ysTea/",
+    "https://vt.tiktok.com/ZS9fctFfmgV1t-yJXrN/",
+    "https://vt.tiktok.com/ZS9fctLfejC5X-8qenb/",
+    "https://vt.tiktok.com/ZS9fctNpvJDoE-ig5r7/",
+    "https://vt.tiktok.com/ZS9fctkCnEAQ4-fjvnK/",
+    "https://vt.tiktok.com/ZS9fcbVaB2GmA-UBd6Z/",
+    "https://vt.tiktok.com/ZS9fctf6aYc1k-7Obfy/",
+    "https://vt.tiktok.com/ZS9fct5scj9KU-Lgq7H/",
+    "https://vt.tiktok.com/ZS9fctHUVHa7H-FSTWF/",
+    "https://vt.tiktok.com/ZS9fcnTFaswcN-TalPx/",
+    "https://vt.tiktok.com/ZS9fcgnnQgRFw-ym7bf/",
+    "https://vt.tiktok.com/ZS9fct6UhhAWw-BzvYB/",
+    "https://vt.tiktok.com/ZS9fcp9V1Agha-zGzbc/",
+    "https://vt.tiktok.com/ZS9fcgoUNgybg-dHweX/",
+    "https://vt.tiktok.com/ZS9fctqdE4f2m-RUwnX/",
+    "https://vt.tiktok.com/ZS9fcbesapYYk-U9LtP/",
+    "https://vt.tiktok.com/ZS9fcGGoQX6Gt-l1F4a/",
+    "https://vt.tiktok.com/ZS9fcnwhjeRdv-uxjxG/",
+    "https://vt.tiktok.com/ZS9fcqTN5gug6-QVZud/",
+    "https://vt.tiktok.com/ZS9fctttGutSW-42j2n/",
+    "https://vt.tiktok.com/ZS9fct7YngUu5-9jCuY/",
+    "https://vt.tiktok.com/ZS9fctPc62yQD-NWM6g/",
+    "https://vt.tiktok.com/ZS9fctTD9BB2a-pYRPS/",
+    "https://vt.tiktok.com/ZS9fctKK2roCd-CPcgS/",
+    "https://vt.tiktok.com/ZS9fcb4TCQA2Q-Kf1CW/",
+    "https://vt.tiktok.com/ZS9fctTbp9NMk-wzvAd/",
+    "https://vt.tiktok.com/ZS9fcpe9Fe6nA-87783/",
+    "https://vt.tiktok.com/ZS9fcnRXPmjhe-O067c/",
+    "https://vt.tiktok.com/ZS9fcnRm8JtpU-XKAof/",
+    "https://vt.tiktok.com/ZS95rsY2UNFUS-tYxBV/",
+    "https://vt.tiktok.com/ZS9fcnY9pxf9F-N8qrf/",
+    "https://vt.tiktok.com/ZS9fcn2pSt32H-MczuX/",
+    "https://vt.tiktok.com/ZS9fcnr6GVyme-6BNVw/",
+    "https://vt.tiktok.com/ZS9fcbqfHJkD8-WFHn7/",
+    "https://vt.tiktok.com/ZS9fcnS8tvgXx-pgFep/",
+    "https://vt.tiktok.com/ZS9fcnUN9ccEo-4jH66/",
+    "https://vt.tiktok.com/ZS9fctCjnmveK-m2EnV/",
+    "https://vt.tiktok.com/ZS95rsFjDUtgT-dSieL/",
+    "https://vt.tiktok.com/ZS9fcWdw8YK5w-HzX0b/",
+    "https://vt.tiktok.com/ZS9fcq2KnWxEd-NgyGT/",
+    "https://vt.tiktok.com/ZS9fcgdFNg687-zvX26/",
+    "https://vt.tiktok.com/ZS9fcg1X3e1cA-yfLSq/",
+    "https://vt.tiktok.com/ZS95rsS9r6HWk-cRsvg/",
+    "https://vt.tiktok.com/ZS9fcbUfnR4hW-2SyR0/",
+    "https://vt.tiktok.com/ZS9fcnuJbRMN7-fzWMT/",
+    "https://vt.tiktok.com/ZS9fcGdgEBKaC-yA3P9/",
+    "https://vt.tiktok.com/ZS9fcgxVLS4fC-a69EN/",
+    "https://vt.tiktok.com/ZS9fcn9KmtFdy-bG3aK/",
+    "https://vt.tiktok.com/ZS9fcnQg33Sac-ohntR/",
+    "https://vt.tiktok.com/ZS9fcnVfaEJP2-4GwIY/",
+    "https://vt.tiktok.com/ZS9fcnqW3bYah-0whAs/",
+    "https://vt.tiktok.com/ZS9fcqg9KB7JW-Xzt4Y/",
+    "https://vt.tiktok.com/ZS9fcb1o9pwc6-Vke5U/",
+    "https://vt.tiktok.com/ZS9fcbhq3x757-TM522/",
+    "https://vt.tiktok.com/ZS9fcbBQYuLPx-iOp4b/",
+    "https://vt.tiktok.com/ZS9fcbtP6xKBV-Vc2A0/",
+    "https://vt.tiktok.com/ZS9fcbTjdXVfb-WQmRe/",
+    "https://vt.tiktok.com/ZS9fcgkkM9gHw-u2gcG/",
+    "https://vt.tiktok.com/ZS9fcGXpFX86y-9Qtm0/",
+    "https://vt.tiktok.com/ZS9fcWAmfBd5b-MUj7s/",
+    "https://vt.tiktok.com/ZS95rsUaTT5pr-1IpbD/",
+    "https://vt.tiktok.com/ZS9fcWPapBhQr-HH6G5/",
+    "https://vt.tiktok.com/ZS95rsaoVwp5y-u3AtM/",
+    "https://vt.tiktok.com/ZS9fcWywEkEkE-JhrcD/",
+    "https://vt.tiktok.com/ZS95rsQ59sEXN-VN9Ig/"
+  ],
+  "produtos": [
+    {
+      "id": "tt_af_1",
+      "apelido": "Cera",
+      "nome": "Cera Espelhamento Cerâmico Renove 120g  ·  Carro e Moto",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8cd25a3e8602472f82f8f78194bcb14e~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+      "pra_que_serve": "Cera com efeito cerâmico que deixa a pintura do carro ou da moto brilhando e protegida da chuva e da sujeira.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqeFdn4fB-Gyl1z/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqeFdn4fB-Gyl1z/"
+      }
+    },
+    {
+      "id": "tt_af_2",
+      "apelido": "Areia",
+      "nome": "Areia Biodegradável Bionature Wisecat 10kg",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/f6bd99f11060468d9fcbfab3f9cae007~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Areia de gato biodegradável que forma torrões fáceis de tirar e segura o cheiro.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcq8kuMwTU-zCuOY/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcq8kuMwTU-zCuOY/"
+      }
+    },
+    {
+      "id": "tt_af_3",
+      "apelido": "Btx",
+      "nome": "BTX Orghanic Premium 300g Plancton Professional",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1e8edcf0ab6f4652b0c354aacd8fab1c~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Tratamento que reduz volume e frizz e deixa o cabelo alinhado, sem formol.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqFekGL1Q-seI4f/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqFekGL1Q-seI4f/"
+      }
+    },
+    {
+      "id": "tt_af_4",
+      "apelido": "Café",
+      "nome": "Café Varanda de Vó Gourmet 500g 100% Arábica",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/44c8d23301eb4185b0a312325d172efb~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Café gourmet 100% arábica, já moído, pra passar em casa.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcq69xJxrY-0ohkL/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcq69xJxrY-0ohkL/"
+      }
+    },
+    {
+      "id": "tt_af_5",
+      "apelido": "Imefort",
+      "nome": "Imefort Cabelos, Pele e Unhas 60 Cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5ce61b2e8fb1461b92aed77e360ffea4~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Suplemento com vitaminas e minerais pra cabelo, pele e unhas.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqPm9vdFm-bVNPD/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqPm9vdFm-bVNPD/"
+      }
+    },
+    {
+      "id": "tt_af_6",
+      "apelido": "4mag",
+      "nome": "Magnésio 4Mag Rituária 180 Cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/115f05b228de459a95fade1589fffb1a~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Suplemento com 4 tipos de magnésio, mineral ligado aos músculos, ao sono e à disposição.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqfgpdj1y-Y9Hup/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqfgpdj1y-Y9Hup/"
+      }
+    },
+    {
+      "id": "tt_af_7",
+      "apelido": "Tipo",
+      "nome": "Colágeno Tipo II Renova Be (2 potes)",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/72d3a9b7c31842ee9c5faedb8eb094ea~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Colágeno tipo II, o tipo ligado à cartilagem das articulações.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqX4hHM2X-s6tF2/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqX4hHM2X-s6tF2/"
+      }
+    },
+    {
+      "id": "tt_af_8",
+      "apelido": "Kit a",
+      "nome": "Kit Facial Kokeshi Completo 3 Passos",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/68035b77e0d8443fb12d1162c745bf61~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Rotina de skincare completa em 3 passos: limpa, trata e hidrata o rosto.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcbYNNtVBS-3vJAB/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcbYNNtVBS-3vJAB/"
+      }
+    },
+    {
+      "id": "tt_af_9",
+      "apelido": "Spring",
+      "nome": "Máscara Capilar Spring Origin Caviar e Colágeno 250g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/71639e8526ea40f881f15091d6858685~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Máscara de hidratação pra cabelo ressecado, com caviar e colágeno.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgdhRoBdV-CTCAC/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgdhRoBdV-CTCAC/"
+      }
+    },
+    {
+      "id": "tt_af_10",
+      "apelido": "Branco",
+      "nome": "Bold Wafer Chocolate Branco 40g (Kit 4)",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5ca41ad929024509b97a6e425e310cea~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Wafer proteico sabor chocolate branco: lanchinho prático com proteína.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgNYa5xMv-4yEl3/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgNYa5xMv-4yEl3/"
+      }
+    },
+    {
+      "id": "tt_af_11",
+      "apelido": "Canfora",
+      "nome": "Pastilhas de Cânfora Bendita 200un Anti-Mofo",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/42df9ccf172a4de8bfd9b73c1b5b45b8~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Pastilhas pra colocar no armário e na gaveta: ajudam a evitar mofo e cheiro de guardado.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcg5NjQWr1-4oxIs/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcg5NjQWr1-4oxIs/"
+      }
+    },
+    {
+      "id": "tt_af_12",
+      "apelido": "Aminocao",
+      "nome": "Aminocao 300g Suplemento para Cães",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/35a7cf8abf62417297673d75a4fe8189~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Suplemento de aminoácidos e vitaminas pra cachorro.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcguktpDSd-rpCVb/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcguktpDSd-rpCVb/"
+      }
+    },
+    {
+      "id": "tt_af_13",
+      "apelido": "Multi tri",
+      "nome": "Combo Multi Mag Inositol + Colágeno Tri Plus Bodyaction",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/4aa83d9ba32d4bc584f5fd2fa4b96ad9~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Combo de magnésio com inositol + colágeno pra pele, cabelo e unhas.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgmHSfaNR-f4cZ8/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgmHSfaNR-f4cZ8/"
+      }
+    },
+    {
+      "id": "tt_af_14",
+      "apelido": "Fito",
+      "nome": "Fito 5 Magnésios Fitoessência 60 Cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/56ffb557533c4517a9b7fdadaa932812~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Cápsula com 5 tipos de magnésio, mineral ligado aos músculos, ao sono e à disposição.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcggoa2bL4-Ag8gp/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcggoa2bL4-Ag8gp/"
+      }
+    },
+    {
+      "id": "tt_af_15",
+      "apelido": "Viva caneta",
+      "nome": "Viva Belle Caneta Líquida para a Pele",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/592ae44e6ae4471d948a3af370188122~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Sérum em formato de caneta pra aplicar direto na pele, prático pra levar na bolsa.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgWgmJu8U-WvzMC/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgWgmJu8U-WvzMC/"
+      }
+    },
+    {
+      "id": "tt_af_16",
+      "apelido": "Manteiga",
+      "nome": "Manteiga Capilar Vegana 500g Salão in Casa",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2f19ebe5d7784a3f96660c2f09675b5e~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Manteiga vegana de nutrição pra cabelo seco: dá pra usar como máscara ou finalizador.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgTnVX1ck-yzxZo/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgTnVX1ck-yzxZo/"
+      }
+    },
+    {
+      "id": "tt_af_17",
+      "apelido": "Prebiotica",
+      "nome": "Fórmula Prebiótica Rituária 200g Suplemento Fibras Alimentares",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ea574842e2a04afab828f233c5294836~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Fibras prebióticas em pó que alimentam as bactérias boas do intestino.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpej3GUvE-3PLY4/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpej3GUvE-3PLY4/"
+      }
+    },
+    {
+      "id": "tt_af_18",
+      "apelido": "Bright",
+      "nome": "BrightPet Probiótico para Cães",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/fc0b1987f5ef445bacfd900d0e96954d~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Probiótico pra cachorro, pra ajudar o intestino do pet.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpdy7fEAf-fWgeC/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpdy7fEAf-fWgeC/"
+      }
+    },
+    {
+      "id": "tt_af_19",
+      "apelido": "Hey doce",
+      "nome": "2un Doce de Leite Zero Açúcar da Hey!Mu",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a88c68d8a24d4841a19185fd27ff34d5~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Doce de leite sem adição de açúcar, pra quem quer um docinho mais leve.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpjrc6kmt-xo7eK/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpjrc6kmt-xo7eK/"
+      }
+    },
+    {
+      "id": "tt_af_20",
+      "apelido": "Noue Light",
+      "nome": "Tonalizante Camuflage Light 140ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/41a717e8431345e5b38b8ffa2701daef~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Tonalizante que disfarça os fios brancos, sem amônia.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgkdhXJ1H-IdFfW/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgkdhXJ1H-IdFfW/"
+      }
+    },
+    {
+      "id": "tt_af_21",
+      "apelido": "Choco",
+      "nome": "BOLD Wafer Chocolate ao Leite 40g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/7b3aa441635346f0a94600898cde81fd~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Wafer proteico sabor chocolate ao leite: lanchinho prático com proteína.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpYKTnUQM-YfdNn/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpYKTnUQM-YfdNn/"
+      }
+    },
+    {
+      "id": "tt_af_22",
+      "apelido": "Brain",
+      "nome": "Fórmula Brain Nootrópico para melhora do foco sem cafeína 60 cáps",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2670f6a977f649c992e30030b9a7a947~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Suplemento pra foco e concentração, sem cafeína.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqhGMjn4e-h0UYr/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqhGMjn4e-h0UYr/"
+      }
+    },
+    {
+      "id": "tt_af_23",
+      "apelido": "Avela",
+      "nome": "BOLD Wafer Avelã 40g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a2d04acf81d64eb3826deb1b3aed548e~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Wafer proteico sabor avelã: lanchinho prático com proteína.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpY8DJG5M-KNZGK/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpY8DJG5M-KNZGK/"
+      }
+    },
+    {
+      "id": "tt_af_24",
+      "apelido": "Bala frutas",
+      "nome": "Bala Energética Dot Frutas vermelhas (25 unidades)",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/337b303ac6164981a474badc442b3a46~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Bala energética com cafeína, pra dar um gás antes do treino ou no trabalho.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqDH4NkPt-b3tKI/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqDH4NkPt-b3tKI/"
+      }
+    },
+    {
+      "id": "tt_af_25",
+      "apelido": "Creme beiermei",
+      "nome": "Creme Hidratante Anti-Idade Super 5A Beiermei 30g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/96da6df8397641cfa7a2ecf5ce2d7990~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Creme facial hidratante anti-idade.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcphDL1342-QGVro/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcphDL1342-QGVro/"
+      }
+    },
+    {
+      "id": "tt_af_26",
+      "apelido": "Luteina",
+      "nome": "Luteína & Zeaxantina Suplemento em cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3d2f50cc1a534478998068d9b0e9c3bf~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Suplemento com luteína e zeaxantina, nutrientes ligados à saúde dos olhos.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpS3poAXC-uhkcU/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpS3poAXC-uhkcU/"
+      }
+    },
+    {
+      "id": "tt_af_27",
+      "apelido": "Nac",
+      "nome": "Kit 3 NACs N-Acetil L-Cisteína 600mg 90 Cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ea66713b462f42a3929f6134da322efd~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "NAC (N-acetilcisteína), antioxidante bem popular na suplementação. Kit pra 90 dias.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpV7gQsYF-beiCc/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpV7gQsYF-beiCc/"
+      }
+    },
+    {
+      "id": "tt_af_28",
+      "apelido": "Omega rituaria",
+      "nome": "Fórmula Cardio Ômega 3 (Super EPA)",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a503f17abd34a0794e16235999a6c4f~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Ômega 3 concentrado em EPA, a gordura boa ligada à saúde do coração.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpv8S2cYQ-pjicM/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpv8S2cYQ-pjicM/"
+      }
+    },
+    {
+      "id": "tt_af_29",
+      "apelido": "Primula",
+      "nome": "Kit 3 Composto Meno Prímula, Borragem e Linhaça",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8ccdb45722d148dfbe999edc68e35692~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my3&from=3376456192",
+      "pra_que_serve": "Óleos de prímula, borragem e linhaça, bem usados por mulheres na TPM e na menopausa.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpqmPeeA7-ZlKdp/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpqmPeeA7-ZlKdp/"
+      }
+    },
+    {
+      "id": "tt_af_30",
+      "apelido": "Soldier",
+      "nome": "Creatina Monohidratada 600g 100% Pura Soldiers Nutrition",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/f6995b47dc5d42a891250f0165f56ff7~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Creatina pura: ajuda na força e no desempenho do treino.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcs62qwj4G-xBiOQ/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcs62qwj4G-xBiOQ/"
+      }
+    },
+    {
+      "id": "tt_af_31",
+      "apelido": "Primer Simple Organic",
+      "nome": "Primer Blur Effect Efeito Borracha",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/60e1b16bd2c94a09a86d396733602d2f~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Primer que disfarça poros e linhas e deixa a pele lisinha antes da maquiagem.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcskc2F1qE-MVfSL/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcskc2F1qE-MVfSL/"
+      }
+    },
+    {
+      "id": "tt_af_32",
+      "apelido": "Tri plus",
+      "nome": "Colágeno Tri Plus Bodyaction",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b30ff6cd4da24b7db80e0945c004b51a~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Colágeno com 3 tipos juntos, pra pele, cabelo, unhas e articulações.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqbMGjw8k-5pEXk/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqbMGjw8k-5pEXk/"
+      }
+    },
+    {
+      "id": "tt_af_33",
+      "apelido": "Power",
+      "nome": "Shampoo e Condicionador para Engrossar e Encorpar Fios Finos",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/c89b85121b0047138258f300d5b89d74~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Shampoo e condicionador pra cabelo fino: dão volume e corpo aos fios.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcg4xvfCAS-XaEfN/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcg4xvfCAS-XaEfN/"
+      }
+    },
+    {
+      "id": "tt_af_34",
+      "apelido": "Liss",
+      "nome": "Liss Up Fioh Liso Inteligente sem Formol",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1401656b77d54a75b44ca54f314a23c9~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Progressiva sem formol que alisa e tira o frizz.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcsNSQNX26-yxkWZ/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcsNSQNX26-yxkWZ/"
+      }
+    },
+    {
+      "id": "tt_af_35",
+      "apelido": "Corretivo Una",
+      "nome": "Corretivo Cobertura Extrema Natura Una 24h",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/969820e340bd485a89a7f2046046dbc3~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Corretivo de alta cobertura da Natura que dura o dia todo: cobre olheira e manchinha.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpKQX7hwB-a3o6U/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpKQX7hwB-a3o6U/"
+      }
+    },
+    {
+      "id": "tt_af_36",
+      "apelido": "Chocomalte",
+      "nome": "BOLD Chocomalte 14g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/80bab4bfe3fc41fb8aa2653b59baf13d~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Barrinha proteica sabor chocomalte, com 14g de proteína.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcs2JhQ3DH-wwkI4/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcs2JhQ3DH-wwkI4/"
+      }
+    },
+    {
+      "id": "tt_af_37",
+      "apelido": "Cardo",
+      "nome": "Cardo Mariano / Silimarina 500mg",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b413a49484474159b4029f923caf40e1~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Suplemento de silimarina (do cardo-mariano), tradicionalmente usado pra ajudar o fígado.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcs6HELnBC-IfG5N/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcs6HELnBC-IfG5N/"
+      }
+    },
+    {
+      "id": "tt_af_38",
+      "apelido": "Ez perfume",
+      "nome": "EZ Silver Essence Perfume Masculino 100ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/e6ec9a447c8041abade31afd1aa67765~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Perfume masculino 100ml, fresco e amadeirado (limão, lavanda e fava tonka), marcante e duradouro.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcsfxEf8Dx-O1c7P/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcsfxEf8Dx-O1c7P/"
+      }
+    },
+    {
+      "id": "tt_af_39",
+      "apelido": "Halitol",
+      "nome": "Halitol 500mg Suplemento Anti Halitose",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/4cf417ba4ba642dc8f6d8e08ab75331d~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Suplemento pra ajudar a combater o mau hálito.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcswqh7ywu-mdBNZ/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcswqh7ywu-mdBNZ/"
+      }
+    },
+    {
+      "id": "tt_af_40",
+      "apelido": "Biotina",
+      "nome": "Wefit Biotina 60 Cápsulas Softgel",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/425a607615334bf5972f8065a1f6bdc9~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Biotina, vitamina ligada ao crescimento de cabelo e unhas.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcGL3RdxYh-SIgvP/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcGL3RdxYh-SIgvP/"
+      }
+    },
+    {
+      "id": "tt_af_41",
+      "apelido": "Peanut pasta de amendoim",
+      "nome": "Dr. Peanut Pasta de Amendoim 600g",
+      "imagem": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8f52ecca9ddb49ab81b2716e1315daf8~tplv-o3syd03w52-resize-png:630:630.png",
+      "pra_que_serve": "Pasta de amendoim de 600g, ótima pro lanche, pro pré-treino e pra receitas.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcG5de3uU5-2SIu9/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcG5de3uU5-2SIu9/"
+      }
+    },
+    {
+      "id": "tt_af_42",
+      "apelido": "Creamy firmador",
+      "nome": "Creamy Creme Firmador Anti-idade",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/cf2a49c541d741b78a2f923107a6c8d8~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Creme facial firmador anti-idade.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcGHQMaba4-Ipr2w/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcGHQMaba4-Ipr2w/"
+      }
+    },
+    {
+      "id": "tt_af_43",
+      "apelido": "Ferritin",
+      "nome": "Suplemento Capilar Ferritin12 Anagrow 60 Cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/044221d6656043609bd1a04b9f005f7c~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Suplemento capilar com ferro, biotina e B12, pra quem sofre com queda de cabelo.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcsRVwShu7-FNBxB/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcsRVwShu7-FNBxB/"
+      }
+    },
+    {
+      "id": "tt_af_44",
+      "apelido": "Mirra",
+      "nome": "Óleo de Mirra Supreme 60ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/f8f3536914604c12acac789c24162975~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Óleo de mirra, usado no cuidado com a pele e em aromaterapia.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcGpKJxBNt-WB0xz/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcGpKJxBNt-WB0xz/"
+      }
+    },
+    {
+      "id": "tt_af_45",
+      "apelido": "5m",
+      "nome": "5M Original 5 Magnésios 60 Cápsulas 350mg",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/80d6eff1a06c41959c2c54387c5df909~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Cápsula com 5 tipos de magnésio, mineral ligado aos músculos, ao sono e à disposição.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcGs49UXQT-gHbZL/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcGs49UXQT-gHbZL/"
+      }
+    },
+    {
+      "id": "tt_af_46",
+      "apelido": "Lápis",
+      "nome": "Lápis de Boca MAC",
+      "imagem": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/ab0a1950d5b44d078cb1fa634206e84a~tplv-o3syd03w52-resize-png:630:630.png",
+      "pra_que_serve": "Lápis de contorno labial da MAC: define a boca e segura o batom.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcGtF7goXE-SxPJc/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcGtF7goXE-SxPJc/"
+      }
+    },
+    {
+      "id": "tt_af_47",
+      "apelido": "Kit",
+      "nome": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/902791d0715a4fb3901c27782c85d808~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Dupla de renovadores faciais pra uniformizar a pele e cuidar da área dos olhos.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcq7xPj1ak-xeVpL/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcq7xPj1ak-xeVpL/"
+      }
+    },
+    {
+      "id": "tt_af_48",
+      "apelido": "PICOLINATO",
+      "nome": "Fórmula Picolinato Booster Rituária 60 Cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/35315f941d594af885186d3183053155~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Picolinato de cromo, mineral usado pra ajudar a controlar a vontade de doce.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpw64eJPn-nmnHY/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpw64eJPn-nmnHY/"
+      }
+    },
+    {
+      "id": "tt_af_49",
+      "apelido": "Linhas",
+      "nome": "Sérum Redutor de Linhas Efeito Lifting Cinderela",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/7a699106ba414fc0a0b4bcc27f60aefb~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Sérum de efeito lifting que disfarça as linhas do rosto por algumas horas.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcG3fc7oB7-176y3/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcG3fc7oB7-176y3/"
+      }
+    },
+    {
+      "id": "tt_af_50",
+      "apelido": "Yoha",
+      "nome": "Creatina Monohidratada 300g Yoha",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b9c5e557ebe04d239c66d45737dce7bd~tplv-aphluv4xwc-resize-png:630:801.png",
+      "pra_que_serve": "Creatina pura: ajuda na força e no desempenho do treino.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcGKoPt5oU-w4slt/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcGKoPt5oU-w4slt/"
+      }
+    },
+    {
+      "id": "tt_af_51",
+      "apelido": "Pro3 primula",
+      "nome": "Kit Pro3Magnésio Composto Meno",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/89e79fb482b5484e8e6d418148ea860d~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Combo de magnésio + óleos de prímula, borragem e linhaça, pensado pra mulher.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpCdLQq8U-Gslns/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpCdLQq8U-Gslns/"
+      }
+    },
+    {
+      "id": "tt_af_52",
+      "apelido": "Pro3",
+      "nome": "Kit 3 Pro3Magnésio + Brinde Melatonina",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9a3f6f053d1b4204a3aff4138027a227~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Kit de magnésio com brinde de melatonina, pra quem quer dormir melhor.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpuH4bu6U-GJ0mX/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpuH4bu6U-GJ0mX/"
+      }
+    },
+    {
+      "id": "tt_af_53",
+      "apelido": "Nac rituaria",
+      "nome": "Fórmula NAC Rituária 30 cáps Antioxidante",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a760ce85184b44b1b824b0f790da1820~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "NAC (N-acetilcisteína), antioxidante bem popular na suplementação.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcGECxd1YQ-Uqxzp/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcGECxd1YQ-Uqxzp/"
+      }
+    },
+    {
+      "id": "tt_af_54",
+      "apelido": "Gueixa olheira",
+      "nome": "Kit Anti Olheiras Kokeshi Roll-On e Hidratante Olhos de Gueixa",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2a785ef3b2f44daa8358961cbf5f4b53~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Roll-on e hidratante pra área dos olhos: ajudam com olheira e inchaço.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqGACUN27-CDXKA/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqGACUN27-CDXKA/"
+      }
+    },
+    {
+      "id": "tt_af_55",
+      "apelido": "Body versus",
+      "nome": "Body Splash Versus Petala Beauty 200ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6f33c1e8124547fea6d07204fe8760f6~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Body splash perfumado pra usar no dia a dia.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcG2sv3jCX-2OC5z/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcG2sv3jCX-2OC5z/"
+      }
+    },
+    {
+      "id": "tt_af_56",
+      "apelido": "Cromo",
+      "nome": "Kit 3 Picolinato de Cromo 250mcg",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a9a1c77bca7e4340882e8c6532deb3f1~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Picolinato de cromo, mineral usado pra ajudar a controlar a vontade de doce. Kit com 3.",
+      "link_principal": "https://vt.tiktok.com/ZS9fct1xW4AUg-IDnFy/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fct1xW4AUg-IDnFy/"
+      }
+    },
+    {
+      "id": "tt_af_57",
+      "apelido": "Queridinhos",
+      "nome": "Trio de Queridinhos (4Mag NAC Picolinato Boost)",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/01cb502bd7204575af701eb850f92c26~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Combo com magnésio, NAC e picolinato de cromo.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcquD9D1gd-dT6p4/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcquD9D1gd-dT6p4/"
+      }
+    },
+    {
+      "id": "tt_af_58",
+      "apelido": "Elmex creme dental",
+      "nome": "Creme Dental Elmex Sensitive Professional 75g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/be3d80b0e16148c9be5342d60f556f08~tplv-aphluv4xwc-resize-jpeg:630:533.jpeg",
+      "pra_que_serve": "Creme dental pra dente sensível.",
+      "link_principal": "https://vt.tiktok.com/ZS95rpEXTWeYV-ysTea/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS95rpEXTWeYV-ysTea/"
+      }
+    },
+    {
+      "id": "tt_af_59",
+      "apelido": "Complexo",
+      "nome": "Kit 3 Complexo B",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/fed1b878684e48deaf2b85b597682397~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Vitaminas do complexo B, ligadas à energia e à disposição. Kit com 3.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctFfmgV1t-yJXrN/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctFfmgV1t-yJXrN/"
+      }
+    },
+    {
+      "id": "tt_af_60",
+      "apelido": "D3+k2",
+      "nome": "Vitamina D3 K2 Puro Nutrition 2000 UI",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/40b7d6c1911e4493b177746d0941d362~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Vitamina D3 com K2, ligadas aos ossos e à imunidade.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctLfejC5X-8qenb/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctLfejC5X-8qenb/"
+      }
+    },
+    {
+      "id": "tt_af_61",
+      "apelido": "Tetra",
+      "nome": "Tetra Magnésio Quelato, Cloreto, Óxido e Malato 60 cáps",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/683d524f76894f92aaa37a119816a96f~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Cápsula com 4 tipos de magnésio, mineral ligado aos músculos, ao sono e à disposição.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctNpvJDoE-ig5r7/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctNpvJDoE-ig5r7/"
+      }
+    },
+    {
+      "id": "tt_af_62",
+      "apelido": "Doce de leite",
+      "nome": "2un Doce de Leite Zero Açúcar da Hey!Mu",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a88c68d8a24d4841a19185fd27ff34d5~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Doce de leite sem adição de açúcar, pra quem quer um docinho mais leve.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctkCnEAQ4-fjvnK/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctkCnEAQ4-fjvnK/"
+      }
+    },
+    {
+      "id": "tt_af_63",
+      "apelido": "A",
+      "nome": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2717d9bedc524176a64dbf5c15dfe160~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Creme gel facial que hidrata e ajuda na firmeza da pele.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcbVaB2GmA-UBd6Z/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcbVaB2GmA-UBd6Z/"
+      }
+    },
+    {
+      "id": "tt_af_64",
+      "apelido": "Complexo Blasmax",
+      "nome": "Complexo B Bioativo B6 B9 B12 Metilfolato Metilcobalamina",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/c67bcf70884340eca4179df4f3b058cd~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Complexo B na forma ativa, que o corpo aproveita melhor. Ligado à energia e disposição.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctf6aYc1k-7Obfy/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctf6aYc1k-7Obfy/"
+      }
+    },
+    {
+      "id": "tt_af_65",
+      "apelido": "Cookies",
+      "nome": "BOLD Cookies & Cream 14g de Proteína",
+      "imagem": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/767796754a0b4a03aeac3b0ebe335db8~tplv-o3syd03w52-resize-png:630:630.png",
+      "pra_que_serve": "Barrinha proteica sabor cookies & cream, com 14g de proteína.",
+      "link_principal": "https://vt.tiktok.com/ZS9fct5scj9KU-Lgq7H/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fct5scj9KU-Lgq7H/"
+      }
+    },
+    {
+      "id": "tt_af_66",
+      "apelido": "BARBOURS fine",
+      "nome": "Body Splash Fine Touch Barbour's 200ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0eb9befa27744b3a943ae14169d8fd75~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Body splash perfumado pra usar no dia a dia.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctHUVHa7H-FSTWF/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctHUVHa7H-FSTWF/"
+      }
+    },
+    {
+      "id": "tt_af_67",
+      "apelido": "Dermosec",
+      "nome": "Neutralizador Antiodor Axilar 100ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/197e9b90928b41038e9bb31c1702df3c~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Tira o cheiro que fica na axila e nas roupas. Usa antes do desodorante.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnTFaswcN-TalPx/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnTFaswcN-TalPx/"
+      }
+    },
+    {
+      "id": "tt_af_68",
+      "apelido": "Viva creme",
+      "nome": "Viva Belle Rolo Facial para Rugas e Papada",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/67754d670fd64b3d839d4f892dac25ea~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Rolinho massageador facial pra rugas e papada.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgnnQgRFw-ym7bf/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgnnQgRFw-ym7bf/"
+      }
+    },
+    {
+      "id": "tt_af_69",
+      "apelido": "Trans resveratrol",
+      "nome": "Trans-Resveratrol",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/d0079c1ec4d947a0b1dfeb51e9730d19~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Antioxidante extraído da uva, ligado ao antienvelhecimento.",
+      "link_principal": "https://vt.tiktok.com/ZS9fct6UhhAWw-BzvYB/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fct6UhhAWw-BzvYB/"
+      }
+    },
+    {
+      "id": "tt_af_70",
+      "apelido": "Pro3 complexo",
+      "nome": "Kit Pro3Magnésio Complexo B",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b1bf1db8a6584dd39152db1102d8a49e~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Combo de magnésio + vitaminas do complexo B, pra energia e disposição.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcp9V1Agha-zGzbc/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcp9V1Agha-zGzbc/"
+      }
+    },
+    {
+      "id": "tt_af_71",
+      "apelido": "Muru",
+      "nome": "Manteiga de Murumuru e D-Pantenol 220ml",
+      "imagem": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/310732325fd14799a65674b2368c3702~tplv-o3syd03w52-resize-png:630:630.png",
+      "pra_que_serve": "Nutrição pra cabelo seco com manteiga de murumuru e pantenol.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgoUNgybg-dHweX/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgoUNgybg-dHweX/"
+      }
+    },
+    {
+      "id": "tt_af_72",
+      "apelido": "Protetor loreal",
+      "nome": "Protetor Solar L'Oréal Paris Solar Expertise Efeito Make-Up",
+      "imagem": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/6abd182d50a2468e8834df3d89e0159b~tplv-o3syd03w52-resize-png:630:630.png",
+      "pra_que_serve": "Protetor solar facial com cor, que já funciona como uma base leve.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctqdE4f2m-RUwnX/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctqdE4f2m-RUwnX/"
+      }
+    },
+    {
+      "id": "tt_af_73",
+      "apelido": "Cola",
+      "nome": "Cola Transparente Multiuso para Reparo de Sapatos",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b0ffd0012e4b48c8a03211b13f9d4aaa~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Cola transparente pra consertar sapato e tênis descolando.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcbesapYYk-U9LtP/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcbesapYYk-U9LtP/"
+      }
+    },
+    {
+      "id": "tt_af_74",
+      "apelido": "Petskin",
+      "nome": "Petskin Suplemento Natural em Pó para Cães e Gatos",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/cc1354b455fa4cfbbce14177dd5f5d2f~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Suplemento em pó pra pele e pelo de cães e gatos com coceira e alergia.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcGGoQX6Gt-l1F4a/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcGGoQX6Gt-l1F4a/"
+      }
+    },
+    {
+      "id": "tt_af_75",
+      "apelido": "Lifell",
+      "nome": "Magnésio & Inositol Melatonina 0,21mg",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/033279e2ac7f4bbf9da3934821250b3b~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Combo de magnésio, inositol e melatonina, pra relaxar e dormir melhor.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnwhjeRdv-uxjxG/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnwhjeRdv-uxjxG/"
+      }
+    },
+    {
+      "id": "tt_af_76",
+      "apelido": "Memo",
+      "nome": "Memo Life Life In 120 Cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/aa2643a170114596a098132ba92cf1c2~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Suplemento pra memória e concentração.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqTN5gug6-QVZud/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqTN5gug6-QVZud/"
+      }
+    },
+    {
+      "id": "tt_af_77",
+      "apelido": "Unha",
+      "nome": "Mix de Óleos para Unhas (Cravo e Tomilho)",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/f49b6b57ef914c4993156fa4280cd4d6~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Óleo de cravo e tomilho pra fortalecer e cuidar das unhas.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctttGutSW-42j2n/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctttGutSW-42j2n/"
+      }
+    },
+    {
+      "id": "tt_af_78",
+      "apelido": "6m",
+      "nome": "6 Magnésios B12 Metilcobalamina 60 Cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bfec196d00f04905aa1e7105801d5a38~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Cápsula com 6 tipos de magnésio + B12, pra músculos, sono e disposição.",
+      "link_principal": "https://vt.tiktok.com/ZS9fct7YngUu5-9jCuY/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fct7YngUu5-9jCuY/"
+      }
+    },
+    {
+      "id": "tt_af_79",
+      "apelido": "Iluminador barbours",
+      "nome": "Iluminador Corporal Golden Glow Barbour's 115ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/36ee08e3f7404682aac39fd563357881~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Hidratante corporal com brilho dourado que deixa a pele iluminada.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctPc62yQD-NWM6g/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctPc62yQD-NWM6g/"
+      }
+    },
+    {
+      "id": "tt_af_80",
+      "apelido": "Select one 120ml",
+      "nome": "Máscara Antifrizz Select One 120ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/7ba92fac40db4564b01f492c6774ecc7~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Máscara que controla o frizz e o volume do cabelo.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctTD9BB2a-pYRPS/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctTD9BB2a-pYRPS/"
+      }
+    },
+    {
+      "id": "tt_af_81",
+      "apelido": "Abobora vita",
+      "nome": "Óleo de Semente de Abóbora 1400mg 120 cáps",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5bf455133b4d49629a8c8e22dbeeac07~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Óleo de semente de abóbora, tradicionalmente usado pra saúde da próstata e do cabelo.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctKK2roCd-CPcgS/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctKK2roCd-CPcgS/"
+      }
+    },
+    {
+      "id": "tt_af_82",
+      "apelido": "Elseve leavein colageno",
+      "nome": "Sérum Elseve Colágeno Lifter 100ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6c2affd873ba4a2ebbbb86cb26ed0889~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Sérum capilar que dá volume e corpo ao cabelo fino.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcb4TCQA2Q-Kf1CW/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcb4TCQA2Q-Kf1CW/"
+      }
+    },
+    {
+      "id": "tt_af_83",
+      "apelido": "Clareador bisyou",
+      "nome": "Clareador de Tons Irregulares Bisyou",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/29fab10ee5d14c7fb83780148611dc1a~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Clareia manchas e tons irregulares da pele, como axila, virilha e cotovelo.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctTbp9NMk-wzvAd/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctTbp9NMk-wzvAd/"
+      }
+    },
+    {
+      "id": "tt_af_84",
+      "apelido": "Tri fiber",
+      "nome": "Bigens Tri Fiber Fibregum 180g",
+      "imagem": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/07580a681f5c40b38f30f548908a4a9c~tplv-o3syd03w52-resize-png:630:630.png",
+      "pra_que_serve": "Fibras em pó que ajudam o intestino a funcionar.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcpe9Fe6nA-87783/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcpe9Fe6nA-87783/"
+      }
+    },
+    {
+      "id": "tt_af_85",
+      "apelido": "Body splash delight",
+      "nome": "Body Splash My Sweet Delight Barbour's 200ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8c65dcdb1c4a416ba031b06b5c46f975~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Body splash com fragrância fresca pra usar no dia a dia.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnRXPmjhe-O067c/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnRXPmjhe-O067c/"
+      }
+    },
+    {
+      "id": "tt_af_86",
+      "apelido": "Brainjuice",
+      "nome": "BrainJuice All In Greens Abacaxi com Hortelã 225g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5ba974749f5440f58f1dbcc3f1bedb3e~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Bebida em pó com vegetais verdes, sabor abacaxi com hortelã. Só misturar na água.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnRm8JtpU-XKAof/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnRm8JtpU-XKAof/"
+      }
+    },
+    {
+      "id": "tt_af_87",
+      "apelido": "Reparador",
+      "nome": "Beleza Nata Reparador",
+      "imagem": "https://p16-latam-linkshare-image-sg.tiktokcdn.com/tos-alisg-i-7pdue4nx4k-sg/bb03e16b698b365d11871c6fa088ad15bd913726cc3ba15014020f4cd8376387~tplv-7pdue4nx4k-1.png",
+      "pra_que_serve": "Reparador de pontas vegano: sela as pontas e tira o aspecto ressecado.",
+      "link_principal": "https://vt.tiktok.com/ZS95rsY2UNFUS-tYxBV/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS95rsY2UNFUS-tYxBV/"
+      }
+    },
+    {
+      "id": "tt_af_88",
+      "apelido": "Trufa",
+      "nome": "BOLD Trufa de Chocolate 14g de Proteína",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/34eeaf1e89044823a8a84b5c3252183b~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Barrinha proteica sabor trufa de chocolate, com 14g de proteína.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnY9pxf9F-N8qrf/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnY9pxf9F-N8qrf/"
+      }
+    },
+    {
+      "id": "tt_af_89",
+      "apelido": "Zencial acido hialuronico",
+      "nome": "Envy Skin Sérum Preenchedor Ácido Hialurônico",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ea95f2225b08499f91d134c2025c029e~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Sérum com ácido hialurônico que hidrata e dá efeito preenchido à pele.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcn2pSt32H-MczuX/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcn2pSt32H-MczuX/"
+      }
+    },
+    {
+      "id": "tt_af_90",
+      "apelido": "Lithothamnium",
+      "nome": "Lithothamnium Ocean Power",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/4f311b0c1f3942788a21b92ec8461c0f~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Cálcio de alga marinha, ligado à saúde dos ossos.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnr6GVyme-6BNVw/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnr6GVyme-6BNVw/"
+      }
+    },
+    {
+      "id": "tt_af_91",
+      "apelido": "Rejuvex",
+      "nome": "Rejuvex Ultra Colágeno e Ácido Hialurônico 60 Cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a6685ba861af495dac529c646edf376a~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Colágeno com ácido hialurônico em cápsulas, pra pele e articulações.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcbqfHJkD8-WFHn7/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcbqfHJkD8-WFHn7/"
+      }
+    },
+    {
+      "id": "tt_af_92",
+      "apelido": "Bombom",
+      "nome": "BOLD Bombom Crocante 14g de Proteína",
+      "imagem": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/06445f4d364d495796870a04bd405bc0~tplv-o3syd03w52-resize-png:630:630.png",
+      "pra_que_serve": "Barrinha proteica sabor bombom crocante, com 14g de proteína.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnS8tvgXx-pgFep/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnS8tvgXx-pgFep/"
+      }
+    },
+    {
+      "id": "tt_af_93",
+      "apelido": "Ureia",
+      "nome": "Kit 2 Cremes de Ureia 10% 500g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/d85bdea1980641dcbef5a258f981b107~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Creme com ureia 10% pra pele muito seca: pé, cotovelo e joelho ressecados.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnUN9ccEo-4jH66/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnUN9ccEo-4jH66/"
+      }
+    },
+    {
+      "id": "tt_af_94",
+      "apelido": "Seca amend",
+      "nome": "Leave-In Amend Essencial Seca Sem Frizz 180g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/f48c3f217a494b789a98e7c78d2c5b5c~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Leave-in que tira o frizz e finaliza o cabelo.",
+      "link_principal": "https://vt.tiktok.com/ZS9fctCjnmveK-m2EnV/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fctCjnmveK-m2EnV/"
+      }
+    },
+    {
+      "id": "tt_af_95",
+      "apelido": "Maca",
+      "nome": "Maca Peruana",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bbfdecacafe74b7bbe100c5a6c472d70~tplv-aphluv4xwc-resize-jpeg:630:630.jpeg",
+      "pra_que_serve": "Raiz de maca peruana, usada pra energia e disposição.",
+      "link_principal": "https://vt.tiktok.com/ZS95rsFjDUtgT-dSieL/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS95rsFjDUtgT-dSieL/"
+      }
+    },
+    {
+      "id": "tt_af_96",
+      "apelido": "Coq10",
+      "nome": "Coenzima Q10 60 Cápsulas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/28cd08e56a5348d5ad46ad1bc256ca80~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Antioxidante ligado à produção de energia das células.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcWdw8YK5w-HzX0b/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcWdw8YK5w-HzX0b/"
+      }
+    },
+    {
+      "id": "tt_af_97",
+      "apelido": "Kit bala",
+      "nome": "Kit Experimentação Bala Energética Dot com Cafeína",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/95791d1cb9a449b7a80ea240508a4017~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Kit pra experimentar as balas energéticas com cafeína.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcq2KnWxEd-NgyGT/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcq2KnWxEd-NgyGT/"
+      }
+    },
+    {
+      "id": "tt_af_98",
+      "apelido": "Tranexamico",
+      "nome": "Envy Skin Sérum Clareador com Ácido Tranexâmico Zencial",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/551c2904263a4309850130e49777ff50~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Sérum com ácido tranexâmico pra clarear manchas no rosto.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgdFNg687-zvX26/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgdFNg687-zvX26/"
+      }
+    },
+    {
+      "id": "tt_af_99",
+      "apelido": "Pdrn",
+      "nome": "Envy Skin Sérum PDRN Exossomos Peptídeos Zencial",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dcc609d22d0f43b2a04a463cb87921f6~tplv-aphluv4xwc-resize-png:630:610.png",
+      "pra_que_serve": "Sérum facial regenerador com PDRN e peptídeos, pra firmeza e viço.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcg1X3e1cA-yfLSq/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcg1X3e1cA-yfLSq/"
+      }
+    },
+    {
+      "id": "tt_af_100",
+      "apelido": "Cadiveu",
+      "nome": "Cadiveu Maxi Ondas",
+      "imagem": "https://p16-latam-linkshare-image-sg.tiktokcdn.com/tos-alisg-i-7pdue4nx4k-sg/6844ba15f87b92de7169edc28e47361e7a15f6aa2846ae6ec3c28b5cb5f1f710~tplv-7pdue4nx4k-1.png",
+      "pra_que_serve": "Leave-in pra cabelo ondulado e cacheado: define e controla o frizz.",
+      "link_principal": "https://vt.tiktok.com/ZS95rsS9r6HWk-cRsvg/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS95rsS9r6HWk-cRsvg/"
+      }
+    },
+    {
+      "id": "tt_af_101",
+      "apelido": "Colageno renova",
+      "nome": "Colágeno Renova Be Verisol com Ácido Hialurônico",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/cf21bca70ae74b919b9d0ccdc6a4ff16~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Colágeno Verisol com ácido hialurônico, o tipo de colágeno mais estudado pra pele.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcbUfnR4hW-2SyR0/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcbUfnR4hW-2SyR0/"
+      }
+    },
+    {
+      "id": "tt_af_102",
+      "apelido": "Magnesio blasmax",
+      "nome": "Magnésio 3 em 1 Blasmax",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/c725d29e52224b4fa8175020da95dfe7~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Cápsula com 3 tipos de magnésio, mineral ligado aos músculos, ao sono e à disposição.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnuJbRMN7-fzWMT/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnuJbRMN7-fzWMT/"
+      }
+    },
+    {
+      "id": "tt_af_103",
+      "apelido": "Fithair",
+      "nome": "FitHair Biotina, Zinco, Ferro e Vitaminas 30 cáps",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/07cde09cc27c49388a30b3fa57e13435~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Suplemento com biotina, zinco, ferro e vitaminas pra cabelo forte.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcGdgEBKaC-yA3P9/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcGdgEBKaC-yA3P9/"
+      }
+    },
+    {
+      "id": "tt_af_104",
+      "apelido": "Provit",
+      "nome": "Multivitamínico A-Z NAC",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/e6b53a1972dd44c0838a7fba1c78104d~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Multivitamínico completo de A a Z, com NAC.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgxVLS4fC-a69EN/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgxVLS4fC-a69EN/"
+      }
+    },
+    {
+      "id": "tt_af_105",
+      "apelido": "Body splash afrodite",
+      "nome": "Body Splash Afrodite Garden",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/302a905cb78146199135c121c91df9ef~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Body splash perfumado pra usar no dia a dia.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcn9KmtFdy-bG3aK/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcn9KmtFdy-bG3aK/"
+      }
+    },
+    {
+      "id": "tt_af_106",
+      "apelido": "Creme crespo power",
+      "nome": "Creme de Pentear Crespo Power Apice 500g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a8a5f96d000f45eaaba5d887ac4cc53f~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Creme de pentear pra cabelo crespo: desembaraça e define.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnQg33Sac-ohntR/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnQg33Sac-ohntR/"
+      }
+    },
+    {
+      "id": "tt_af_107",
+      "apelido": "Nac quantum",
+      "nome": "NAC 500mg Quantum Nutrition",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5d4ea5dc5ea041859c301f61bd89b3ab~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "NAC (N-acetilcisteína), antioxidante bem popular na suplementação.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnVfaEJP2-4GwIY/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnVfaEJP2-4GwIY/"
+      }
+    },
+    {
+      "id": "tt_af_108",
+      "apelido": "Melatonina always",
+      "nome": "Kit 3 Melatonina em Gotas",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1ba1bd4fb3e84790bd104a3389ea1dbd~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Melatonina em gotas, hormônio que ajuda a regular o sono. Kit com 3.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcnqW3bYah-0whAs/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcnqW3bYah-0whAs/"
+      }
+    },
+    {
+      "id": "tt_af_109",
+      "apelido": "Curcuma",
+      "nome": "Kit 3 ProCurcumin + Brinde D3K2",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9c9e65cb7f8f4029a0a8af1fde4edded~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Cúrcuma, conhecida como anti-inflamatório natural, com brinde de vitamina D3K2.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcqg9KB7JW-Xzt4Y/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcqg9KB7JW-Xzt4Y/"
+      }
+    },
+    {
+      "id": "tt_af_110",
+      "apelido": "Desodorante cristal",
+      "nome": "Desodorante Natural Pedra Cristal de Sal 60g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/7970c8d23e7c415fb6b4f6aaa0d6a947~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Desodorante natural de pedra de sal, sem alumínio e sem perfume.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcb1o9pwc6-Vke5U/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcb1o9pwc6-Vke5U/"
+      }
+    },
+    {
+      "id": "tt_af_111",
+      "apelido": "Creme Elseve Colageno",
+      "nome": "Creme de Tratamento L'Oréal Elseve Colágeno Lifter 300g",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a3454e993ebf46cfaffe3e749080f832~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Creme de tratamento pra cabelo fino, que dá volume e corpo.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcbhq3x757-TM522/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcbhq3x757-TM522/"
+      }
+    },
+    {
+      "id": "tt_af_112",
+      "apelido": "Bigboom",
+      "nome": "BigBoom Creatina 3 em 1 com Colágeno e BCAA",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0215e61bbe574771b4a22a0d9ebe1c1d~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Creatina com colágeno e BCAA, pra força e recuperação no treino.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcbBQYuLPx-iOp4b/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcbBQYuLPx-iOp4b/"
+      }
+    },
+    {
+      "id": "tt_af_113",
+      "apelido": "Ghk-Cu zencial Envy Skin",
+      "nome": "Envy Skin GHK-Cu 2,5% Zencial",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/d47c5fe8941c420ab724c62f60fc4e84~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Sérum com peptídeo de cobre, ligado à firmeza e regeneração da pele.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcbtP6xKBV-Vc2A0/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcbtP6xKBV-Vc2A0/"
+      }
+    },
+    {
+      "id": "tt_af_114",
+      "apelido": "Zencial Envy Hair Exossomos",
+      "nome": "Envy Hair Sérum Capilar GHK-Cu 2,5% com PDRN e Exossomos",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0a85ebcc1f4840c1badbd28ea4113420~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Sérum capilar com peptídeo de cobre, pra fortalecer os fios e ajudar no crescimento.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcbTjdXVfb-WQmRe/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcbTjdXVfb-WQmRe/"
+      }
+    },
+    {
+      "id": "tt_af_115",
+      "apelido": "Noue castanho",
+      "nome": "Camuflage Touch Castanho Escuro 75ml",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/574e2118a1c246cb82cdae0b9e617f65~tplv-aphluv4xwc-resize-png:630:630.png",
+      "pra_que_serve": "Retoque de raiz que disfarça os fios brancos na hora.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcgkkM9gHw-u2gcG/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcgkkM9gHw-u2gcG/"
+      }
+    },
+    {
+      "id": "tt_af_116",
+      "apelido": "Creamy Pore Refiner",
+      "nome": "Pore Refiner Pads Suavizador de Poros Creamy",
+      "imagem": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/88caa6a6f4534bc1988a4e4545ec54da~tplv-o3syd03w52-resize-png:630:630.png",
+      "pra_que_serve": "Disquinhos que suavizam os poros e controlam a oleosidade.",
+      "link_principal": "https://vt.tiktok.com/ZS9fcGXpFX86y-9Qtm0/",
+      "links_por_conta": {
+        "atemporal": "https://vt.tiktok.com/ZS9fcGXpFX86y-9Qtm0/"
+      }
+    },
+    {
+      "id": "tt_af_117",
+      "apelido": "Hibisco",
+      "nome": "Hibisco Solúvel",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a5738404a5fd4cba8a3d8f89457ab142~tplv-aphluv4xwc-resize-jpeg:630:630.jpeg",
+      "pra_que_serve": "Chá de hibisco instantâneo com fibras, só misturar na água.",
+      "link_principal": "https://vt.tiktok.com/ZS95rsUaTT5pr-1IpbD/",
+      "links_por_conta": {
+        "ttk": "https://vt.tiktok.com/ZS9fcWAmfBd5b-MUj7s/",
+        "atemporal": "https://vt.tiktok.com/ZS95rsUaTT5pr-1IpbD/"
+      }
+    },
+    {
+      "id": "tt_af_118",
+      "apelido": "Cachorro forte",
+      "nome": "Cachorro Forte Gold 250g Suplemento para Cães",
+      "imagem": "https://p16-latam-linkshare-image-sg.tiktokcdn.com/tos-alisg-i-7pdue4nx4k-sg/e195595eda443cbc0db175612e67ae21259dec370508c3de1077b6d1585dd355~tplv-7pdue4nx4k-1.png",
+      "pra_que_serve": "Suplemento pra cachorro com ômega 3 e condroitina, pras articulações.",
+      "link_principal": "https://vt.tiktok.com/ZS95rsaoVwp5y-u3AtM/",
+      "links_por_conta": {
+        "ttk": "https://vt.tiktok.com/ZS9fcWPapBhQr-HH6G5/",
+        "atemporal": "https://vt.tiktok.com/ZS95rsaoVwp5y-u3AtM/"
+      }
+    },
+    {
+      "id": "tt_af_119",
+      "apelido": "Femme rituaria",
+      "nome": "Fórmula Femme Nutri Multivitamínico Mulher 60 caps Rituária",
+      "imagem": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3b8021ca4e804894a10910f7877734f7~tplv-aphluv4xwc-resize-jpeg:630:630.jpeg",
+      "pra_que_serve": "Multivitamínico feminino com vitaminas e minerais pro dia a dia.",
+      "link_principal": "https://vt.tiktok.com/ZS95rsQ59sEXN-VN9Ig/",
+      "links_por_conta": {
+        "ttk": "https://vt.tiktok.com/ZS9fcWywEkEkE-JhrcD/",
+        "atemporal": "https://vt.tiktok.com/ZS95rsQ59sEXN-VN9Ig/"
+      }
+    }
+  ]
+}

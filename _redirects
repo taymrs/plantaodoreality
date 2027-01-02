@@ -1,0 +1,15 @@
+/api/enquete-ativa                /api/enquete-ativa.json         200
+/api/enquete-ativa/               /api/enquete-ativa.json         200
+/wp-json/bbb27/v1/enquete-ativa   /api/enquete-ativa.json         200
+/wp-json/bbb27/v1/enquete-ativa/  /api/enquete-ativa.json         200
+/              /index.html         200
+/bio           /bio.html           200
+/bio/          /bio.html           200
+/links         /bio.html           200
+/links/        /bio.html           200
+/paredao       /index.html         200
+/achadinhos    /achadinhos.html    200
+/noticias      /noticias.html      200
+/sobre         /institucional.html 200
+/privacidade   /institucional.html 200
+/termos        /institucional.html 200
